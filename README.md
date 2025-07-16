@@ -65,7 +65,7 @@ _Not much!_ There are a few tweaks we made to make the project more community-fr
 
 - We removed Stability-specific account features such as billing, API key management, etc.
 
-  - These features are still available at [DreamStudio's account page](https://dreamstudio.ai/account).
+  - These features are still available at [DreamStudio's platform page](https://platform.stability.ai/).
 
 ### Will [DreamStudio](https://dreamstudio.ai) still be supported?
 
