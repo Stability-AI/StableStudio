@@ -1,11 +1,10 @@
-import * as StableStudio from "@stability/stablestudio-plugin";
-
 import { Generation } from "~/Generation";
+import { StableDiffusionStyle } from "~/Plugin";
 import { Theme } from "~/Theme";
 
 export * from "./Styles";
 
-export type Style = StableStudio.StableDiffusionStyle;
+export type Style = StableDiffusionStyle;
 export namespace Style {
   export const apply = ({
     input,

@@ -1,9 +1,8 @@
-import * as StableStudio from "@stability/stablestudio-plugin";
 import * as ReactQuery from "@tanstack/react-query";
 
-import { Plugin } from "~/Plugin";
+import { Plugin, StableDiffusionSampler } from "~/Plugin";
 
-export type Samplers = StableStudio.StableDiffusionSampler[];
+export type Samplers = StableDiffusionSampler[];
 export namespace Samplers {
   export const use = () => {
     const getStableDiffusionSamplers = Plugin.use(

@@ -1,9 +1,8 @@
-import * as StableStudio from "@stability/stablestudio-plugin";
 import * as ReactQuery from "@tanstack/react-query";
 
-import { Plugin } from "~/Plugin";
+import { Plugin, StableDiffusionModel } from "~/Plugin";
 
-export type Models = StableStudio.StableDiffusionModel[];
+export type Models = StableDiffusionModel[];
 export namespace Models {
   export const use = () => {
     const getStableDiffusionModels = Plugin.use(

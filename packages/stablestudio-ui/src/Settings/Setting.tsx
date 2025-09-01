@@ -1,6 +1,5 @@
-import { PluginSetting } from "@stability/stablestudio-plugin";
 import { Markdown } from "~/Markdown";
-
+import { PluginSetting } from "~/Plugin";
 import { Theme } from "~/Theme";
 
 export function Setting({

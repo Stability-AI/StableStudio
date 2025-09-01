@@ -1,11 +1,10 @@
+import { Markdown } from "~/Markdown";
 import {
+  Plugin,
   PluginManifest,
   PluginSettings,
   PluginStatus,
-} from "@stability/stablestudio-plugin";
-import { Markdown } from "~/Markdown";
-
-import { Plugin } from "~/Plugin";
+} from "~/Plugin";
 import { Theme } from "~/Theme";
 
 import { Panel } from "./Panel";
@@ -24,7 +23,6 @@ export function Manifest({
   settings: PluginSettings;
   setSetting: (key: string, value: any) => void;
 }) {
-  const unloadPlugin = Plugin.useUnload();
   return (
     <Panel className="flex flex-col gap-2">
       <div className="flex flex-col">
@@ -82,15 +80,6 @@ export function Manifest({
                 </div>
               )}
             </div>
-            {id && unloadPlugin && (
-              <Theme.Button
-                className="h-18"
-                icon={Theme.Icon.Trash}
-                onClick={() => id && unloadPlugin(id)}
-              >
-                Uninstall
-              </Theme.Button>
-            )}
           </div>
           <div className="mt-2 flex gap-5">
             {manifest?.version && (

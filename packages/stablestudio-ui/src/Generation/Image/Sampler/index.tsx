@@ -1,10 +1,10 @@
-import * as StableStudio from "@stability/stablestudio-plugin";
+import { StableDiffusionSampler } from "~/Plugin";
 
 import { Dropdown } from "./Dropdown";
 
 export * from "./Samplers";
 
-export type Sampler = StableStudio.StableDiffusionSampler[];
+export type Sampler = StableDiffusionSampler[];
 
 export declare namespace Sampler {
   export { Dropdown };

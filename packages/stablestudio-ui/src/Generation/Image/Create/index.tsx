@@ -1,9 +1,8 @@
-import * as StableStudio from "@stability/stablestudio-plugin";
 import throttledQueue from "throttled-queue";
 
 import { Generation } from "~/Generation";
 import { GlobalState } from "~/GlobalState";
-import { Plugin } from "~/Plugin";
+import { Plugin, StableDiffusionImage } from "~/Plugin";
 
 import { Button } from "./Button";
 
@@ -205,7 +204,7 @@ export namespace Create {
 
 // TODO: Move somewhere else
 function cropImage(
-  image: StableStudio.StableDiffusionImage,
+  image: StableDiffusionImage,
   input: Generation.Image.Input
 ) {
   return new Promise<Generation.Image | void>((resolve) => {

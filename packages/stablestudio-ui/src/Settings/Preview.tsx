@@ -1,5 +1,4 @@
-import { PluginManifest } from "@stability/stablestudio-plugin";
-
+import { PluginManifest } from "~/Plugin";
 import { Theme } from "~/Theme";
 
 export function Preview({

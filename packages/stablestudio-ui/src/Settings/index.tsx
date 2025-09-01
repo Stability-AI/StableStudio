@@ -1,17 +1,14 @@
-import { PluginStatus } from "@stability/stablestudio-plugin";
 import { Link } from "react-router-dom";
 
 import { GlobalState } from "~/GlobalState";
-import { Plugin } from "~/Plugin";
+import { Plugin, PluginStatus } from "~/Plugin";
 import { Theme } from "~/Theme";
 
-import { Install } from "./Install";
 import { Manifest } from "./Manifest";
 import { Setting } from "./Setting";
 
 export function Settings() {
   const [pluginStatus, setPluginStatus] = useState<PluginStatus | undefined>();
-  const pluginSetup = Plugin.useSetup();
 
   const { manifest, settings, setSetting, getStatus } = Plugin.use(
     ({ manifest, settings, setSetting, getStatus }) => ({
@@ -31,7 +28,7 @@ export function Settings() {
       const status = getStatus();
       if (status) {
         if (status instanceof Promise) {
-          setPluginStatus((previous) => ({
+          setPluginStatus((previous: any) => ({
             ...previous,
             indicator: "loading",
           }));
@@ -91,11 +88,6 @@ export function Settings() {
               value: developerMode,
             }}
           />
-          {developerMode && (
-            <Install
-              installPlugin={(url) => url && pluginSetup.loadFromURL(url)}
-            />
-          )}
         </div>
       </div>
     </>
